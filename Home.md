@@ -5,7 +5,9 @@
 - [注意事項](https://github.com/minnesota2131/ZA_1.0/wiki/#注意事項)
 - [自動化機能](https://github.com/minnesota2131/ZA_1.0/wiki/#自動化機能)
 # 各部名称
-
+<details>
+<summary>タップすると展開します。</summary>
+  
 ![](https://i.imgur.com/YoLcVZL.jpg)
 - **ボタン**<br>
 機能の選択や各種設定を行います。<br>
@@ -50,7 +52,7 @@ TVモードで使用する場合は、ドック横のUSB端子に接続してく
 ![](https://i.imgur.com/aJTshsY.jpg)  
 ![](https://i.imgur.com/HMPv4ar.jpg)
 
-4. 使いたい機能の説明通りにゲーム内で準備を済ませて、指定されて回数分だけ自動化装置のボタンを押します。
+4. 使いたい機能の説明通りにゲーム内で準備を済ませて、指定された回数分だけ自動化装置のボタンを押します。
 
 6. 装置が正常に接続されていれば、自動で作業を始めます。  
 上手く動かない場合は、[動かない場合](https://github.com/minnesota2131/ZA_1.0/wiki/#動かない場合)を参考にやり直してください。

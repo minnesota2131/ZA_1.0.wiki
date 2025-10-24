@@ -6,7 +6,7 @@
 - [自動化機能](https://github.com/minnesota2131/ZA_1.0/wiki/#自動化機能)
 # 各部名称
 <details>
-<summary>タップすると展開します。</summary>
+<summary>タップすると展開</summary>
   
 ![](https://i.imgur.com/YoLcVZL.jpg)
 - **ボタン**<br>
@@ -31,7 +31,7 @@ USBケーブルを接続した後は、極力抜き差しを行わないで使�
 
 # 使い方
 <details>
-<summary>タップすると展開します。</summary>
+<summary>タップすると展開</summary>
   
 1. 自動化装置にUSBケーブルを接続します。  
 差し込んだ後は、抜き差しは極力行わないでください。  
